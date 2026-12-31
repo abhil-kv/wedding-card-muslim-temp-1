@@ -1,0 +1,21 @@
+{
+  "name": "wedding",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@fontsource/amiri": "^6.0.1",
+    "@fontsource/cinzel": "^6.0.1",
+    "@fontsource/great-vibes": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "type": "module"
+}

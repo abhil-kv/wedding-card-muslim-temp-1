@@ -1,0 +1,83 @@
+@import "@fontsource/cinzel/latin-400.css";
+@import "@fontsource/cinzel/latin-700.css";
+@import "@fontsource/great-vibes/latin-400.css";
+@import "@fontsource/amiri/arabic-400.css";
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { font-size: 16px; }
+body { background: #efe2ca url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2744%27%20height%3D%2744%27%3E%3Cg%20fill%3D%27%238b9b78%27%20opacity%3D%27.45%27%3E%3Cpath%20d%3D%27M22%2030v-9%27%20stroke%3D%27%238b9b78%27/%3E%3Cellipse%20cx%3D%2717%27%20cy%3D%2727%27%20rx%3D%275%27%20ry%3D%272%27%20transform%3D%27rotate%2830%2017%2027%29%27/%3E%3Cellipse%20cx%3D%2727%27%20cy%3D%2727%27%20rx%3D%275%27%20ry%3D%272%27%20transform%3D%27rotate%28-30%2027%2027%29%27/%3E%3C/g%3E%3Cg%20fill%3D%27%23c4767a%27%20opacity%3D%27.5%27%3E%3Ccircle%20cx%3D%2722%27%20cy%3D%2715%27%20r%3D%273%27/%3E%3Ccircle%20cx%3D%2717%27%20cy%3D%2719%27%20r%3D%272.5%27/%3E%3Ccircle%20cx%3D%2727%27%20cy%3D%2719%27%20r%3D%272.5%27/%3E%3C/g%3E%3C/svg%3E"); color: #5d6650; font-family: Cinzel, Georgia, serif; }
+.page { min-height: 100vh; padding: 3rem; display: flex; justify-content: center; align-items: flex-start; overflow: hidden; }
+
+/* frame */
+.card { position: relative; width: 100%; max-width: 38rem; container-type: inline-size; padding: clamp(10px, 3.5%, 22px);
+  background: #dfe2c8 url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A//www.w3.org/2000/svg%27%20width%3D%2728%27%20height%3D%2728%27%3E%3Cg%20fill%3D%27none%27%20stroke%3D%27%236f8565%27%20stroke-width%3D%271%27%3E%3Cpath%20d%3D%27M7%207h14v14H7z%27/%3E%3Cpath%20d%3D%27M14%204l10%2010-10%2010L4%2014z%27/%3E%3Cpath%20d%3D%27M0%2014h4M24%2014h4M14%200v4M14%2024v4M0%200l7%207M28%200l-7%207M0%2028l7-7M28%2028l-7-7%27/%3E%3C/g%3E%3Ccircle%20cx%3D%2714%27%20cy%3D%2714%27%20r%3D%273%27%20fill%3D%27%23c4767a%27/%3E%3C/svg%3E"); border: 2px solid #6f8565; box-shadow: 0 18px 50px rgb(80 55 30 / .25); }
+.paper { position: relative; text-align: center; background: radial-gradient(ellipse at 50% 30%, #fdf6e8, #f3e6cd);
+  border: 2px solid #6f8565; outline: 1px solid #b89850; outline-offset: -7px;
+  padding: 11cqw 6cqw 62cqw; font-size: clamp(11px, 3.1cqw, 18px); line-height: 1.55; min-height: calc(100vh - 8rem); }
+.paper p { margin-bottom: .55em; }
+
+.bismillah { font-family: Amiri, serif; font-size: 2em; color: #56694a; animation: wipe 1.6s .2s both; }
+.verse { color: #8a4446; font-weight: 700; font-size: .9em; }
+.verse small { display: block; font-weight: 400; font-size: .82em; }
+.lead { text-wrap: balance; }
+.rose { color: #8f4f4c; }
+.parents { font-weight: 700; font-size: 1.08em; }
+.paper h2 { font: 400 2.75em/1.25 "Great Vibes", cursive; color: #8c6a18; padding: .05em 0; }
+.inshallah { margin-top: 1em; }
+.date { color: #8a4446; font-weight: 700; font-size: 1.08em; }
+.venue { position: relative; z-index: 4; display: flex; flex-direction: column; align-items: center; margin-top: .9em; color: #8a4446; font-weight: 700; text-decoration: none; }
+.venue svg { width: 2em; height: 2em; fill: currentColor; }
+.venue:hover span { text-decoration: underline; }
+.venue:focus-visible { outline: 2px solid #8a4446; outline-offset: 4px; }
+
+/* text reveals */
+.up { animation: up .8s both; }
+.zoom { animation: zoom 1.1s cubic-bezier(.2, .9, .3, 1.25) both; }
+.word { display: inline-block; white-space: nowrap; }
+.char { display: inline-block; animation: char .3s both; }
+@keyframes up { from { opacity: 0; transform: translateY(1.6em); } }
+@keyframes zoom { from { opacity: 0; transform: scale(.25); } }
+@keyframes char { from { opacity: 0; transform: translateX(-.5em); } }
+@keyframes wipe { from { clip-path: inset(0 0 0 100%); } to { clip-path: inset(0); } }
+
+/* flowers: slide in once, then sway in the wind for ever */
+.art { position: absolute; pointer-events: none; z-index: 2; filter: drop-shadow(2px 4px 3px rgb(80 50 30 / .22)); }
+.art svg { display: block; width: 100%; height: auto; overflow: visible; }
+.cherry     { width: 44cqw; left: max(-3rem, -7cqw); bottom: -2cqw; animation: from-left 2.2s .1s both cubic-bezier(.2,.8,.2,1); z-index: 3; }
+.carnations { width: 29cqw; left: 20cqw; bottom: -5cqw; animation: from-bottom 2.2s .6s both cubic-bezier(.2,.8,.2,1); }
+.roses      { width: 37cqw; top: max(-3rem, -6cqw); right: max(-3rem, -6cqw); animation: from-corner 2.2s .3s both cubic-bezier(.2,.8,.2,1); }
+.lilies     { width: 24cqw; right: max(-3rem, -9cqw); top: 44%; animation: from-right 2.2s .9s both cubic-bezier(.2,.8,.2,1); }
+.pavilion   { width: 47cqw; right: -1cqw; bottom: 0; animation: from-bottom 2s .2s both cubic-bezier(.2,.8,.2,1); }
+@keyframes from-left   { from { opacity: 0; transform: translate(-80%, 20%) rotate(-18deg); } }
+@keyframes from-right  { from { opacity: 0; transform: translate(90%, 0) rotate(20deg); } }
+@keyframes from-bottom { from { opacity: 0; transform: translateY(70%) scale(.8); } }
+@keyframes from-corner { from { opacity: 0; transform: translate(60%, -60%) rotate(25deg); } }
+.sway { animation: sway var(--d) ease-in-out infinite alternate; }
+@keyframes sway { 0% { transform: rotate(calc(var(--a) * -1)); } 60% { transform: rotate(calc(var(--a) * .9)); } 80% { transform: rotate(calc(var(--a) * .3)); } 100% { transform: rotate(var(--a)); } }
+
+/* butterflies and the shadows they cast on the card */
+.butterflies { position: absolute; inset: 0; pointer-events: none; z-index: 5; }
+.fly { position: absolute; left: 0; top: 0; width: 0; height: 0; }
+.fly svg { display: block; position: absolute; width: calc(var(--size) * clamp(34px, 10cqw, 58px)); translate: -50% -50%; overflow: visible; }
+.fly.shadow svg { filter: brightness(0) blur(3px); opacity: .22; }
+.wing { animation: flap .28s ease-in-out infinite alternate; transform-origin: 0 0; }
+@keyframes flap { to { transform: scaleX(.2); } }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; } }
+
+/* 3D stage */
+.stage { position: relative; width: 100%; min-height: 100vh; overflow: hidden; touch-action: pan-y; -webkit-tap-highlight-color: transparent; }
+.stage canvas { display: block; }
+.loading { position: absolute; top: 45vh; width: 100%; text-align: center; }
+.venue-hit { position: absolute; }
+.venue-hit:focus-visible { outline: 2px solid #8a4446; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+
+/* closed cover */
+.seal-hit { position: absolute; z-index: 3; background: none; border: 0; border-radius: 999px; cursor: pointer; }
+.seal-hit:focus-visible { outline: 2px solid #f4dfa4; }
+.hint { position: absolute; z-index: 2; left: 0; width: 100%; text-align: center; pointer-events: none; color: #fbe9b8; font: 700 15px Cinzel, serif; text-shadow: 0 1px 4px #0009; }
+.stage.closed .venue-hit, .stage.opening .venue-hit { display: none; }
+.mute { position: fixed; z-index: 6; right: .5rem; bottom: .5rem; padding: .45rem .8rem; border: 1px solid #b08d45; border-radius: 999px; background: #fdf5e4; color: #6e2529; font: 700 12px Cinzel, serif; cursor: pointer; }
+.flat-cover { min-height: 100vh; display: grid; place-content: center; justify-items: center; gap: 1.5rem; margin: 0; background: #385440; color: #fbe9b8; }
+.flat-seal { width: 8rem; height: 8rem; border-radius: 50%; border: 6px double #5d3f0c; background: #d5a748; color: #5d3f0c; font: 2.8rem "Great Vibes", cursive; cursor: pointer; box-shadow: 0 0 0 100vmin transparent, 0 8px 24px #0008; }
